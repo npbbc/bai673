@@ -5,33 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - mola
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  type: ss
+  server: 194.87.69.12
+  port: 18443
+  cipher: aes-256-gcm
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 02 - mola
   type: vless
-  server: 212.41.28.104
+  server: 185.189.195.19
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: akzvjfpucditncujua.fcloudservices.site
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 03 - mola
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 04 - mola
   type: vless
   server: 136.148.83.70
   port: 443
@@ -40,6 +29,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 04 - mola
+  type: vless
+  server: 81.163.22.114
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
 - name: 🇷🇺 俄罗斯 (Russia) 05 - mola
   type: vless
   server: 136.148.83.70
@@ -49,6 +47,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 06 - mola
+  type: vless
+  server: 136.148.83.69
+  port: 443
+  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: szqbx-ru-77dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 07 - mola
+  type: vless
+  server: 136.148.83.71
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 08 - mola
+  type: ss
+  server: 90.156.203.62
+  port: 5112
+  cipher: chacha20-ietf-poly1305
+  password: VVlAff77CnAU43Aoc5j15Y
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,6 +82,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - mola
   - 🇷🇺 俄罗斯 (Russia) 04 - mola
   - 🇷🇺 俄罗斯 (Russia) 05 - mola
+  - 🇷🇺 俄罗斯 (Russia) 06 - mola
+  - 🇷🇺 俄罗斯 (Russia) 07 - mola
+  - 🇷🇺 俄罗斯 (Russia) 08 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +95,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - mola
   - 🇷🇺 俄罗斯 (Russia) 04 - mola
   - 🇷🇺 俄罗斯 (Russia) 05 - mola
+  - 🇷🇺 俄罗斯 (Russia) 06 - mola
+  - 🇷🇺 俄罗斯 (Russia) 07 - mola
+  - 🇷🇺 俄罗斯 (Russia) 08 - mola
 rules:
 - MATCH,PROXIES
