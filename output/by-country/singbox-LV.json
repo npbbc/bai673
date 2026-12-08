@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇻 LV 01 - mola",
+        "🇱🇻 LV 02 - mola",
+        "🇱🇻 LV 03 - mola",
+        "🇱🇻 LV 04 - mola",
+        "🇱🇻 LV 05 - mola",
+        "🇱🇻 LV 06 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇻 LV 01 - mola",
+        "🇱🇻 LV 02 - mola",
+        "🇱🇻 LV 03 - mola",
+        "🇱🇻 LV 04 - mola",
+        "🇱🇻 LV 05 - mola",
+        "🇱🇻 LV 06 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
