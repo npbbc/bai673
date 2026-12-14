@@ -6,48 +6,6 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - mola
   type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: journal14.pocketfern.top
-  network: ws
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
-- name: 🇷🇺 俄罗斯 (Russia) 02 - mola
-  type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: journal14.pocketfern.top
-  network: ws
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
-- name: 🇷🇺 俄罗斯 (Russia) 03 - mola
-  type: vless
-  server: ridge79.nookandladle.xyz
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - mola
-  type: vless
   server: 168.113.137.79
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
@@ -59,24 +17,18 @@ proxies:
   ws-opts:
     path: /api/ridge/r79-nl
     headers:
-      Host: 168.113.137.79
+      Host: ridge79.nookandladle.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - mola
-  - 🇷🇺 俄罗斯 (Russia) 02 - mola
-  - 🇷🇺 俄罗斯 (Russia) 03 - mola
-  - 🇷🇺 俄罗斯 (Russia) 04 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - mola
-  - 🇷🇺 俄罗斯 (Russia) 02 - mola
-  - 🇷🇺 俄罗斯 (Russia) 03 - mola
-  - 🇷🇺 俄罗斯 (Russia) 04 - mola
 rules:
 - MATCH,PROXIES
