@@ -13,19 +13,12 @@ proxies:
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 02 - mola
   type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 03 - mola
-  type: ss
   server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 04 - mola
+- name: 🇦🇪 阿联酋 (UAE) 03 - mola
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -38,6 +31,13 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 04 - mola
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇪 阿联酋 (UAE) 05 - mola
   type: vless
   server: 95.174.68.188
@@ -78,12 +78,19 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 08 - mola
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 140.225.209.182
 - name: 🇦🇪 阿联酋 (UAE) 09 - mola
   type: vless
   server: 95.174.68.188
@@ -99,17 +106,18 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 10 - mola
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: speedtestmark.com
   network: ws
   ws-opts:
-    path: /vless
+    path: /vless-ws
     headers:
-      Host: 95.174.68.188
+      Host: 140.225.209.182
 - name: 🇦🇪 阿联酋 (UAE) 11 - mola
   type: vless
   server: 95.174.68.188
@@ -123,6 +131,33 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 12 - mola
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 13 - mola
+  type: vless
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 140.225.209.182
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,6 +174,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 09 - mola
   - 🇦🇪 阿联酋 (UAE) 10 - mola
   - 🇦🇪 阿联酋 (UAE) 11 - mola
+  - 🇦🇪 阿联酋 (UAE) 12 - mola
+  - 🇦🇪 阿联酋 (UAE) 13 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -155,5 +192,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 09 - mola
   - 🇦🇪 阿联酋 (UAE) 10 - mola
   - 🇦🇪 阿联酋 (UAE) 11 - mola
+  - 🇦🇪 阿联酋 (UAE) 12 - mola
+  - 🇦🇪 阿联酋 (UAE) 13 - mola
 rules:
 - MATCH,PROXIES

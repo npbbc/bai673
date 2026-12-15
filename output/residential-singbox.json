@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇯🇵 日本 (Japan) 01 (家宽) - mola",
+        "🇺🇸 美国 (United States) 02 (家宽) - mola",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇯🇵 日本 (Japan) 01 (家宽) - mola",
+        "🇺🇸 美国 (United States) 02 (家宽) - mola",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
