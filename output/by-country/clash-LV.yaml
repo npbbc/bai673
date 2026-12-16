@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - mola
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 03 - mola
   type: vmess
   server: 87.82.206.17
@@ -47,83 +47,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 05 - mola
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 06 - mola
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 07 - mola
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 08 - mola
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - mola
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 10 - mola
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 11 - mola
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -134,13 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - mola
   - 🇱🇻 LV 03 - mola
   - 🇱🇻 LV 04 - mola
-  - 🇱🇻 LV 05 - mola
-  - 🇱🇻 LV 06 - mola
-  - 🇱🇻 LV 07 - mola
-  - 🇱🇻 LV 08 - mola
-  - 🇱🇻 LV 09 - mola
-  - 🇱🇻 LV 10 - mola
-  - 🇱🇻 LV 11 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -150,12 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - mola
   - 🇱🇻 LV 03 - mola
   - 🇱🇻 LV 04 - mola
-  - 🇱🇻 LV 05 - mola
-  - 🇱🇻 LV 06 - mola
-  - 🇱🇻 LV 07 - mola
-  - 🇱🇻 LV 08 - mola
-  - 🇱🇻 LV 09 - mola
-  - 🇱🇻 LV 10 - mola
-  - 🇱🇻 LV 11 - mola
 rules:
 - MATCH,PROXIES
