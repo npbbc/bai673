@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - mola",
+        "🇹🇯 TJ 02 - mola",
+        "🇹🇯 TJ 03 - mola",
+        "🇹🇯 TJ 04 - mola",
+        "🇹🇯 TJ 05 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - mola",
+        "🇹🇯 TJ 02 - mola",
+        "🇹🇯 TJ 03 - mola",
+        "🇹🇯 TJ 04 - mola",
+        "🇹🇯 TJ 05 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

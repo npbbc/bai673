@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇻🇳 VN 01 - mola",
-        "🇻🇳 VN 02 - mola"
+        "🇻🇳 VN 02 - mola",
+        "🇻🇳 VN 03 - mola",
+        "🇻🇳 VN 04 - mola"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 VN 01 - mola",
-        "🇻🇳 VN 02 - mola"
+        "🇻🇳 VN 02 - mola",
+        "🇻🇳 VN 03 - mola",
+        "🇻🇳 VN 04 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },

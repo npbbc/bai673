@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇩 MD 01 - mola",
+        "🇲🇩 MD 02 - mola",
+        "🇲🇩 MD 03 - mola",
+        "🇲🇩 MD 04 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇩 MD 01 - mola",
+        "🇲🇩 MD 02 - mola",
+        "🇲🇩 MD 03 - mola",
+        "🇲🇩 MD 04 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

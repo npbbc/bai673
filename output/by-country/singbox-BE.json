@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - mola",
+        "🇧🇪 BE 02 - mola",
+        "🇧🇪 BE 03 - mola",
+        "🇧🇪 BE 04 - mola",
+        "🇧🇪 BE 05 - mola",
+        "🇧🇪 BE 06 - mola",
+        "🇧🇪 BE 07 - mola",
+        "🇧🇪 BE 08 - mola",
+        "🇧🇪 BE 09 - mola",
+        "🇧🇪 BE 10 - mola",
+        "🇧🇪 BE 11 - mola",
+        "🇧🇪 BE 12 - mola",
+        "🇧🇪 BE 13 - mola",
+        "🇧🇪 BE 14 - mola",
+        "🇧🇪 BE 15 - mola",
+        "🇧🇪 BE 16 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - mola",
+        "🇧🇪 BE 02 - mola",
+        "🇧🇪 BE 03 - mola",
+        "🇧🇪 BE 04 - mola",
+        "🇧🇪 BE 05 - mola",
+        "🇧🇪 BE 06 - mola",
+        "🇧🇪 BE 07 - mola",
+        "🇧🇪 BE 08 - mola",
+        "🇧🇪 BE 09 - mola",
+        "🇧🇪 BE 10 - mola",
+        "🇧🇪 BE 11 - mola",
+        "🇧🇪 BE 12 - mola",
+        "🇧🇪 BE 13 - mola",
+        "🇧🇪 BE 14 - mola",
+        "🇧🇪 BE 15 - mola",
+        "🇧🇪 BE 16 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
