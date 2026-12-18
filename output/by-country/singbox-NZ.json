@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - mola"
+        "🇳🇿 NZ 01 - mola",
+        "🇳🇿 NZ 02 - mola",
+        "🇳🇿 NZ 03 - mola",
+        "🇳🇿 NZ 04 - mola"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - mola"
+        "🇳🇿 NZ 01 - mola",
+        "🇳🇿 NZ 02 - mola",
+        "🇳🇿 NZ 03 - mola",
+        "🇳🇿 NZ 04 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },
