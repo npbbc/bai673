@@ -6,40 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - mola
   type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.241.190.8
-- name: 🇹🇯 TJ 02 - mola
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇯 TJ 03 - mola
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇯 TJ 04 - mola
-  type: vmess
-  server: 186.241.190.6
+  server: 186.241.190.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,7 +15,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇯 TJ 05 - mola
+- name: 🇹🇯 TJ 02 - mola
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇯 TJ 03 - mola
   type: vmess
   server: 186.241.190.17
   port: 1270
@@ -59,17 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.17
-- name: 🇹🇯 TJ 06 - mola
+- name: 🇹🇯 TJ 04 - mola
   type: vmess
-  server: 186.241.190.15
-  port: 11371
+  server: 186.241.190.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,8 +57,6 @@ proxy-groups:
   - 🇹🇯 TJ 02 - mola
   - 🇹🇯 TJ 03 - mola
   - 🇹🇯 TJ 04 - mola
-  - 🇹🇯 TJ 05 - mola
-  - 🇹🇯 TJ 06 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -90,7 +66,5 @@ proxy-groups:
   - 🇹🇯 TJ 02 - mola
   - 🇹🇯 TJ 03 - mola
   - 🇹🇯 TJ 04 - mola
-  - 🇹🇯 TJ 05 - mola
-  - 🇹🇯 TJ 06 - mola
 rules:
 - MATCH,PROXIES
