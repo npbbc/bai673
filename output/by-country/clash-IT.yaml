@@ -6,24 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - mola
   type: vmess
-  server: 202.50.253.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.132
-- name: 🇮🇹 意大利 (Italy) 02 - mola
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 03 - mola
-  type: vmess
   server: 185.164.175.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,205 +15,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 185.164.175.42
-- name: 🇮🇹 意大利 (Italy) 04 - mola
-  type: vmess
-  server: 185.164.175.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.98
-- name: 🇮🇹 意大利 (Italy) 05 - mola
-  type: vmess
-  server: 185.164.175.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.153
-- name: 🇮🇹 意大利 (Italy) 06 - mola
-  type: vmess
-  server: 202.50.253.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.6
-- name: 🇮🇹 意大利 (Italy) 07 - mola
-  type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.62
-- name: 🇮🇹 意大利 (Italy) 08 - mola
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 09 - mola
-  type: vmess
-  server: 185.164.175.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.98
-- name: 🇮🇹 意大利 (Italy) 10 - mola
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 11 - mola
+- name: 🇮🇹 意大利 (Italy) 02 - mola
   type: ss
   server: 202.50.253.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 12 - mola
+- name: 🇮🇹 意大利 (Italy) 03 - mola
   type: ss
-  server: 202.50.253.99
+  server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 13 - mola
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 14 - mola
-  type: vmess
-  server: 81.22.36.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 15 - mola
-  type: vmess
-  server: 185.164.175.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.33
-- name: 🇮🇹 意大利 (Italy) 16 - mola
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 17 - mola
-  type: vmess
-  server: 185.164.175.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.153
-- name: 🇮🇹 意大利 (Italy) 18 - mola
-  type: vmess
-  server: 185.164.175.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.98
-- name: 🇮🇹 意大利 (Italy) 19 - mola
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 20 - mola
-  type: ss
-  server: 202.50.253.108
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 21 - mola
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 22 - mola
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - mola
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 24 - mola
-  type: vmess
-  server: 202.50.253.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 25 - mola
-  type: ss
-  server: 81.22.36.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 26 - mola
+- name: 🇮🇹 意大利 (Italy) 04 - mola
   type: vmess
   server: 185.164.175.89
   port: 1270
@@ -242,68 +40,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 27 - mola
-  type: vmess
-  server: 202.50.253.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.42
-- name: 🇮🇹 意大利 (Italy) 28 - mola
-  type: vmess
-  server: 185.164.175.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 29 - mola
+- name: 🇮🇹 意大利 (Italy) 05 - mola
   type: ss
-  server: 202.50.253.90
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 06 - mola
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 07 - mola
+  type: ss
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 30 - mola
+- name: 🇮🇹 意大利 (Italy) 08 - mola
   type: vmess
-  server: 202.50.253.132
+  server: 81.22.36.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 31 - mola
-  type: ss
-  server: 202.50.253.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 32 - mola
-  type: vmess
-  server: 202.50.253.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.42
-- name: 🇮🇹 意大利 (Italy) 33 - mola
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -311,7 +72,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 34 - mola
+- name: 🇮🇹 意大利 (Italy) 09 - mola
   type: vmess
   server: 185.164.175.62
   port: 1270
@@ -322,21 +83,141 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 35 - mola
+- name: 🇮🇹 意大利 (Italy) 10 - mola
   type: ss
-  server: 202.50.253.54
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 11 - mola
+  type: ss
+  server: 202.50.253.9
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 36 - mola
+- name: 🇮🇹 意大利 (Italy) 12 - mola
+  type: vmess
+  server: 185.164.175.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.98
+- name: 🇮🇹 意大利 (Italy) 13 - mola
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.42
+- name: 🇮🇹 意大利 (Italy) 14 - mola
   type: ss
-  server: 202.50.253.36
-  port: 2999
+  server: 202.50.253.90
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 37 - mola
+- name: 🇮🇹 意大利 (Italy) 15 - mola
+  type: vmess
+  server: 202.50.253.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.6
+- name: 🇮🇹 意大利 (Italy) 16 - mola
+  type: ss
+  server: 202.50.253.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 17 - mola
+  type: vmess
+  server: 185.164.175.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.33
+- name: 🇮🇹 意大利 (Italy) 18 - mola
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 19 - mola
+  type: vmess
+  server: 185.164.175.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.153
+- name: 🇮🇹 意大利 (Italy) 20 - mola
+  type: vmess
+  server: 202.50.253.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.42
+- name: 🇮🇹 意大利 (Italy) 21 - mola
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 22 - mola
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.62
+- name: 🇮🇹 意大利 (Italy) 23 - mola
+  type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 24 - mola
   type: vmess
   server: 185.164.175.78
   port: 11371
@@ -347,27 +228,146 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 38 - mola
+- name: 🇮🇹 意大利 (Italy) 25 - mola
   type: ss
-  server: 202.50.253.119
+  server: 202.50.253.36
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 26 - mola
+  type: ss
+  server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 39 - mola
+- name: 🇮🇹 意大利 (Italy) 27 - mola
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 28 - mola
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.132
+- name: 🇮🇹 意大利 (Italy) 29 - mola
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 30 - mola
+  type: ss
+  server: 81.22.36.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 31 - mola
+  type: ss
+  server: 202.50.253.108
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 32 - mola
+  type: vmess
+  server: 185.164.175.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.98
+- name: 🇮🇹 意大利 (Italy) 33 - mola
   type: ss
   server: 202.50.253.27
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 40 - mola
+- name: 🇮🇹 意大利 (Italy) 34 - mola
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 35 - mola
+  type: vmess
+  server: 202.50.253.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 36 - mola
   type: ss
-  server: 202.50.253.47
+  server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇮🇹 意大利 (Italy) 37 - mola
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 38 - mola
+  type: vmess
+  server: 185.164.175.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.98
+- name: 🇮🇹 意大利 (Italy) 39 - mola
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 40 - mola
+  type: vmess
+  server: 185.164.175.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.153
 proxy-groups:
 - name: PROXIES
   type: select

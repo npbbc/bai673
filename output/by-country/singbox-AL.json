@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - mola"
+        "🇦🇱 AL 01 - mola",
+        "🇦🇱 AL 02 - mola",
+        "🇦🇱 AL 03 - mola",
+        "🇦🇱 AL 04 - mola",
+        "🇦🇱 AL 05 - mola"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - mola"
+        "🇦🇱 AL 01 - mola",
+        "🇦🇱 AL 02 - mola",
+        "🇦🇱 AL 03 - mola",
+        "🇦🇱 AL 04 - mola",
+        "🇦🇱 AL 05 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },
