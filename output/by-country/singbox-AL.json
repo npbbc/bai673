@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇦🇱 AL 01 - mola",
+        "🇦🇱 AL 02 - mola",
+        "🇦🇱 AL 03 - mola",
+        "🇦🇱 AL 04 - mola",
+        "🇦🇱 AL 05 - mola",
+        "🇦🇱 AL 06 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇦🇱 AL 01 - mola",
+        "🇦🇱 AL 02 - mola",
+        "🇦🇱 AL 03 - mola",
+        "🇦🇱 AL 04 - mola",
+        "🇦🇱 AL 05 - mola",
+        "🇦🇱 AL 06 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
