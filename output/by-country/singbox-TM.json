@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇲 TM 01 - mola",
+        "🇹🇲 TM 02 - mola",
+        "🇹🇲 TM 03 - mola",
+        "🇹🇲 TM 04 - mola"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇲 TM 01 - mola",
+        "🇹🇲 TM 02 - mola",
+        "🇹🇲 TM 03 - mola",
+        "🇹🇲 TM 04 - mola"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
