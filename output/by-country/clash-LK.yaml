@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - mola
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 02 - mola
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇱🇰 LK 03 - mola
   type: vmess
   server: 95.134.118.15
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 04 - mola
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,10 +58,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇱🇰 LK 06 - mola
   type: vmess
-  server: 95.134.118.15
+  server: 95.134.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,26 +72,22 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 07 - mola
   type: vmess
-  server: 158.173.246.98
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 08 - mola
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇰 LK 09 - mola
   type: ss
   server: 95.134.118.18
@@ -109,10 +105,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 11 - mola
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -123,15 +119,15 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 12 - mola
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 158.173.246.98
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 13 - mola
   type: vmess
   server: 95.134.118.8
@@ -142,10 +138,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 95.134.118.8
 - name: 🇱🇰 LK 14 - mola
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -153,7 +149,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 15 - mola
   type: vmess
   server: 95.134.118.8
@@ -164,18 +160,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 95.134.118.8
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 16 - mola
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 95.134.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 17 - mola
   type: vmess
   server: 95.134.118.8
@@ -188,12 +184,16 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇱🇰 LK 18 - mola
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 19 - mola
   type: vmess
   server: 158.173.246.98
@@ -205,17 +205,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 20 - mola
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -240,7 +229,6 @@ proxy-groups:
   - 🇱🇰 LK 17 - mola
   - 🇱🇰 LK 18 - mola
   - 🇱🇰 LK 19 - mola
-  - 🇱🇰 LK 20 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -265,6 +253,5 @@ proxy-groups:
   - 🇱🇰 LK 17 - mola
   - 🇱🇰 LK 18 - mola
   - 🇱🇰 LK 19 - mola
-  - 🇱🇰 LK 20 - mola
 rules:
 - MATCH,PROXIES
