@@ -5,36 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - mola
-  type: ss
-  server: 93.177.115.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 02 - mola
-  type: ss
-  server: 151.247.78.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 03 - mola
-  type: ss
-  server: 93.177.115.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - mola
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 05 - mola
   type: vmess
-  server: 151.247.78.60
+  server: 151.247.78.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,8 +14,174 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 02 - mola
+  type: ss
+  server: 80.174.120.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 03 - mola
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 04 - mola
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.24
+- name: 🇪🇸 西班牙 (Spain) 05 - mola
+  type: vmess
+  server: 151.247.78.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.42
 - name: 🇪🇸 西班牙 (Spain) 06 - mola
+  type: ss
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 07 - mola
+  type: vmess
+  server: 151.247.78.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 08 - mola
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 09 - mola
+  type: vmess
+  server: 93.177.115.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.78
+- name: 🇪🇸 西班牙 (Spain) 10 - mola
+  type: vmess
+  server: 93.177.115.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.33
+- name: 🇪🇸 西班牙 (Spain) 11 - mola
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 12 - mola
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 13 - mola
+  type: vmess
+  server: 80.174.120.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 14 - mola
+  type: vmess
+  server: 151.247.78.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 15 - mola
+  type: ss
+  server: 93.177.115.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 16 - mola
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.24
+- name: 🇪🇸 西班牙 (Spain) 17 - mola
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 18 - mola
+  type: vmess
+  server: 151.247.78.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 19 - mola
+  type: ss
+  server: 93.177.115.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 20 - mola
   type: vmess
   server: 80.174.120.17
   port: 1270
@@ -54,23 +192,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 07 - mola
-  type: ss
-  server: 93.177.115.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 08 - mola
-  type: ss
-  server: 93.177.115.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 09 - mola
+- name: 🇪🇸 西班牙 (Spain) 21 - mola
   type: vmess
-  server: 80.174.120.6
+  server: 93.177.115.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -78,35 +202,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 80.174.120.6
-- name: 🇪🇸 西班牙 (Spain) 10 - mola
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 11 - mola
-  type: ss
-  server: 93.177.115.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 12 - mola
+  servername: 93.177.115.96
+- name: 🇪🇸 西班牙 (Spain) 22 - mola
   type: vmess
-  server: 151.247.78.80
-  port: 1270
+  server: 151.247.78.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.78.80
-- name: 🇪🇸 西班牙 (Spain) 13 - mola
+  servername: 151.247.78.78
+- name: 🇪🇸 西班牙 (Spain) 23 - mola
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 24 - mola
   type: vmess
-  server: 151.247.78.80
+  server: 151.247.78.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -115,23 +232,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 14 - mola
-  type: ss
-  server: 80.174.120.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 25 - mola
+  type: vmess
+  server: 151.247.78.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 15 - mola
-  type: ss
-  server: 93.177.115.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 26 - mola
+  type: vmess
+  server: 151.247.78.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 16 - mola
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.51
+- name: 🇪🇸 西班牙 (Spain) 27 - mola
+  type: vmess
+  server: 151.247.78.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.15
+- name: 🇪🇸 西班牙 (Spain) 28 - mola
   type: ss
-  server: 93.177.115.63
+  server: 93.177.115.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -157,6 +293,18 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - mola
   - 🇪🇸 西班牙 (Spain) 15 - mola
   - 🇪🇸 西班牙 (Spain) 16 - mola
+  - 🇪🇸 西班牙 (Spain) 17 - mola
+  - 🇪🇸 西班牙 (Spain) 18 - mola
+  - 🇪🇸 西班牙 (Spain) 19 - mola
+  - 🇪🇸 西班牙 (Spain) 20 - mola
+  - 🇪🇸 西班牙 (Spain) 21 - mola
+  - 🇪🇸 西班牙 (Spain) 22 - mola
+  - 🇪🇸 西班牙 (Spain) 23 - mola
+  - 🇪🇸 西班牙 (Spain) 24 - mola
+  - 🇪🇸 西班牙 (Spain) 25 - mola
+  - 🇪🇸 西班牙 (Spain) 26 - mola
+  - 🇪🇸 西班牙 (Spain) 27 - mola
+  - 🇪🇸 西班牙 (Spain) 28 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -178,5 +326,17 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - mola
   - 🇪🇸 西班牙 (Spain) 15 - mola
   - 🇪🇸 西班牙 (Spain) 16 - mola
+  - 🇪🇸 西班牙 (Spain) 17 - mola
+  - 🇪🇸 西班牙 (Spain) 18 - mola
+  - 🇪🇸 西班牙 (Spain) 19 - mola
+  - 🇪🇸 西班牙 (Spain) 20 - mola
+  - 🇪🇸 西班牙 (Spain) 21 - mola
+  - 🇪🇸 西班牙 (Spain) 22 - mola
+  - 🇪🇸 西班牙 (Spain) 23 - mola
+  - 🇪🇸 西班牙 (Spain) 24 - mola
+  - 🇪🇸 西班牙 (Spain) 25 - mola
+  - 🇪🇸 西班牙 (Spain) 26 - mola
+  - 🇪🇸 西班牙 (Spain) 27 - mola
+  - 🇪🇸 西班牙 (Spain) 28 - mola
 rules:
 - MATCH,PROXIES
