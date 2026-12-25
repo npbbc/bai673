@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 LT 01 - mola"
+        "🌐 其他地区 (Other) 01 - mola",
+        "🌐 其他地区 (Other) 02 - mola",
+        "🌐 其他地区 (Other) 03 - mola",
+        "🌐 其他地区 (Other) 04 - mola"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 LT 01 - mola"
+        "🌐 其他地区 (Other) 01 - mola",
+        "🌐 其他地区 (Other) 02 - mola",
+        "🌐 其他地区 (Other) 03 - mola",
+        "🌐 其他地区 (Other) 04 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },
