@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - mola
   type: vless
-  server: 104.21.89.251
+  server: 104.18.9.55
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - mola
   type: vless
-  server: 173.245.49.24
+  server: icook.hk
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -34,7 +34,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - mola
   type: vless
-  server: 104.18.99.69
+  server: 104.18.94.107
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -48,21 +48,21 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - mola
   type: vless
-  server: 104.16.230.132
+  server: bestcf.030101.xyz
   port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 05 - mola
   type: vless
-  server: www.npmjs.com
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -74,36 +74,6 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - mola
-  type: vless
-  server: 172.67.67.89
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 07 - mola
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,8 +84,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - mola
   - 🌐 其他地区 (Other) 04 - mola
   - 🌐 其他地区 (Other) 05 - mola
-  - 🌐 其他地区 (Other) 06 - mola
-  - 🌐 其他地区 (Other) 07 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -126,7 +94,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - mola
   - 🌐 其他地区 (Other) 04 - mola
   - 🌐 其他地区 (Other) 05 - mola
-  - 🌐 其他地区 (Other) 06 - mola
-  - 🌐 其他地区 (Other) 07 - mola
 rules:
 - MATCH,PROXIES

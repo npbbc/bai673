@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 NG 01 - mola",
-        "🇳🇬 NG 02 - mola",
-        "🇳🇬 NG 03 - mola"
+        "🇳🇬 NG 01 - mola"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 NG 01 - mola",
-        "🇳🇬 NG 02 - mola",
-        "🇳🇬 NG 03 - mola"
+        "🇳🇬 NG 01 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },

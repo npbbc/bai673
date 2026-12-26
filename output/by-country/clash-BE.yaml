@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - mola
   type: vmess
-  server: 188.191.111.58
+  server: 82.152.192.94
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 82.152.192.94
 - name: 🇧🇪 BE 02 - mola
   type: vmess
   server: 188.191.111.26
@@ -28,100 +28,16 @@ proxies:
   servername: None
 - name: 🇧🇪 BE 03 - mola
   type: vmess
-  server: 82.152.192.77
-  port: 11371
+  server: 188.191.111.38
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.77
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
 - name: 🇧🇪 BE 04 - mola
-  type: vmess
-  server: 82.152.192.45
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 05 - mola
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 06 - mola
-  type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.225
-- name: 🇧🇪 BE 07 - mola
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 08 - mola
-  type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.231
-- name: 🇧🇪 BE 09 - mola
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 10 - mola
-  type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.21
-- name: 🇧🇪 BE 11 - mola
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 12 - mola
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -132,20 +48,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.161
-- name: 🇧🇪 BE 13 - mola
-  type: vmess
-  server: 188.191.111.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇧🇪 BE 05 - mola
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 14 - mola
+- name: 🇧🇪 BE 06 - mola
   type: vmess
-  server: 82.152.192.167
+  server: 82.152.192.21
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -153,10 +65,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 15 - mola
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 07 - mola
   type: vmess
-  server: 188.191.111.18
+  server: 188.191.111.36
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - mola
+  type: vmess
+  server: 82.152.192.110
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -164,19 +87,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 16 - mola
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 09 - mola
   type: vmess
-  server: 82.152.192.233
-  port: 1270
+  server: 188.191.111.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.233
-- name: 🇧🇪 BE 17 - mola
+  servername: ''
+- name: 🇧🇪 BE 10 - mola
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -187,9 +110,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.118
-- name: 🇧🇪 BE 18 - mola
+- name: 🇧🇪 BE 11 - mola
   type: vmess
-  server: 82.152.192.52
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -197,8 +120,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.52
-- name: 🇧🇪 BE 19 - mola
+  servername: ''
+- name: 🇧🇪 BE 12 - mola
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 13 - mola
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.79
+- name: 🇧🇪 BE 14 - mola
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.8
+- name: 🇧🇪 BE 15 - mola
   type: vmess
   server: 82.152.192.64
   port: 11371
@@ -209,10 +165,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.64
-- name: 🇧🇪 BE 20 - mola
+- name: 🇧🇪 BE 16 - mola
   type: vmess
-  server: 188.191.111.28
-  port: 1270
+  server: 82.152.192.223
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -220,9 +176,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 21 - mola
+- name: 🇧🇪 BE 17 - mola
   type: vmess
-  server: 82.152.192.52
+  server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -230,7 +186,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.52
+  servername: 82.152.192.233
+- name: 🇧🇪 BE 18 - mola
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.225
 proxy-groups:
 - name: PROXIES
   type: select
@@ -254,9 +221,6 @@ proxy-groups:
   - 🇧🇪 BE 16 - mola
   - 🇧🇪 BE 17 - mola
   - 🇧🇪 BE 18 - mola
-  - 🇧🇪 BE 19 - mola
-  - 🇧🇪 BE 20 - mola
-  - 🇧🇪 BE 21 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -280,8 +244,5 @@ proxy-groups:
   - 🇧🇪 BE 16 - mola
   - 🇧🇪 BE 17 - mola
   - 🇧🇪 BE 18 - mola
-  - 🇧🇪 BE 19 - mola
-  - 🇧🇪 BE 20 - mola
-  - 🇧🇪 BE 21 - mola
 rules:
 - MATCH,PROXIES
