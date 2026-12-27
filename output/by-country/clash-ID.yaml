@@ -5,9 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - mola
+  type: vless
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
+- name: 🇮🇩 ID 02 - mola
   type: vmess
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,21 +28,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 02 - mola
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇩 ID 03 - mola
   type: vmess
-  server: 87.229.48.15
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +41,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 04 - mola
   type: vmess
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -47,7 +49,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 05 - mola
   type: vmess
   server: 87.229.48.6
@@ -58,10 +60,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - mola
   type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,7 +74,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 07 - mola
   type: vmess
-  server: 87.229.48.8
+  server: 87.229.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -83,7 +85,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 08 - mola
   type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,8 +96,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 09 - mola
   type: vmess
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -105,7 +107,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 10 - mola
   type: vmess
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -113,11 +115,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 11 - mola
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -127,8 +129,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 12 - mola
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -138,7 +140,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 13 - mola
   type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -149,18 +151,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 14 - mola
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 15 - mola
-  type: vmess
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -168,8 +159,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.229.48.15
-- name: 🇮🇩 ID 16 - mola
+  servername: ''
+- name: 🇮🇩 ID 15 - mola
   type: vmess
   server: 87.229.48.17
   port: 1270
@@ -179,7 +170,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -200,7 +191,6 @@ proxy-groups:
   - 🇮🇩 ID 13 - mola
   - 🇮🇩 ID 14 - mola
   - 🇮🇩 ID 15 - mola
-  - 🇮🇩 ID 16 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -221,6 +211,5 @@ proxy-groups:
   - 🇮🇩 ID 13 - mola
   - 🇮🇩 ID 14 - mola
   - 🇮🇩 ID 15 - mola
-  - 🇮🇩 ID 16 - mola
 rules:
 - MATCH,PROXIES
