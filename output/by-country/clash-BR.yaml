@@ -5,26 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - mola
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 02 - mola
   type: ss
-  server: 151.244.213.63
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇷 BR 02 - mola
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
 - name: 🇧🇷 BR 03 - mola
   type: vmess
-  server: 151.244.213.42
+  server: 151.244.213.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.42
+  servername: 151.244.213.24
 - name: 🇧🇷 BR 04 - mola
   type: ss
   server: 151.244.213.36
@@ -42,25 +42,21 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 05 - mola
   type: ss
-  server: 151.244.213.9
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 06 - mola
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.44
 - name: 🇧🇷 BR 07 - mola
   type: vmess
-  server: 151.244.213.60
+  server: 151.244.213.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,29 +64,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.60
+  servername: 151.244.213.51
 - name: 🇧🇷 BR 08 - mola
   type: ss
-  server: 151.244.213.27
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 09 - mola
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 10 - mola
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 11 - mola
   type: vmess
   server: 151.244.213.62
   port: 1270
@@ -100,19 +82,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 12 - mola
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇧🇷 BR 13 - mola
+  servername: ''
+- name: 🇧🇷 BR 10 - mola
   type: vmess
   server: 151.245.115.8
   port: 1270
@@ -123,201 +94,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.115.8
-- name: 🇧🇷 BR 14 - mola
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 15 - mola
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 16 - mola
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 17 - mola
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 18 - mola
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 19 - mola
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 20 - mola
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 21 - mola
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.44
-- name: 🇧🇷 BR 22 - mola
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.6
-- name: 🇧🇷 BR 23 - mola
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 24 - mola
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 25 - mola
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 26 - mola
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 27 - mola
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 28 - mola
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 29 - mola
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 30 - mola
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.6
-- name: 🇧🇷 BR 31 - mola
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 32 - mola
+- name: 🇧🇷 BR 11 - mola
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -340,27 +117,6 @@ proxy-groups:
   - 🇧🇷 BR 09 - mola
   - 🇧🇷 BR 10 - mola
   - 🇧🇷 BR 11 - mola
-  - 🇧🇷 BR 12 - mola
-  - 🇧🇷 BR 13 - mola
-  - 🇧🇷 BR 14 - mola
-  - 🇧🇷 BR 15 - mola
-  - 🇧🇷 BR 16 - mola
-  - 🇧🇷 BR 17 - mola
-  - 🇧🇷 BR 18 - mola
-  - 🇧🇷 BR 19 - mola
-  - 🇧🇷 BR 20 - mola
-  - 🇧🇷 BR 21 - mola
-  - 🇧🇷 BR 22 - mola
-  - 🇧🇷 BR 23 - mola
-  - 🇧🇷 BR 24 - mola
-  - 🇧🇷 BR 25 - mola
-  - 🇧🇷 BR 26 - mola
-  - 🇧🇷 BR 27 - mola
-  - 🇧🇷 BR 28 - mola
-  - 🇧🇷 BR 29 - mola
-  - 🇧🇷 BR 30 - mola
-  - 🇧🇷 BR 31 - mola
-  - 🇧🇷 BR 32 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -377,26 +133,5 @@ proxy-groups:
   - 🇧🇷 BR 09 - mola
   - 🇧🇷 BR 10 - mola
   - 🇧🇷 BR 11 - mola
-  - 🇧🇷 BR 12 - mola
-  - 🇧🇷 BR 13 - mola
-  - 🇧🇷 BR 14 - mola
-  - 🇧🇷 BR 15 - mola
-  - 🇧🇷 BR 16 - mola
-  - 🇧🇷 BR 17 - mola
-  - 🇧🇷 BR 18 - mola
-  - 🇧🇷 BR 19 - mola
-  - 🇧🇷 BR 20 - mola
-  - 🇧🇷 BR 21 - mola
-  - 🇧🇷 BR 22 - mola
-  - 🇧🇷 BR 23 - mola
-  - 🇧🇷 BR 24 - mola
-  - 🇧🇷 BR 25 - mola
-  - 🇧🇷 BR 26 - mola
-  - 🇧🇷 BR 27 - mola
-  - 🇧🇷 BR 28 - mola
-  - 🇧🇷 BR 29 - mola
-  - 🇧🇷 BR 30 - mola
-  - 🇧🇷 BR 31 - mola
-  - 🇧🇷 BR 32 - mola
 rules:
 - MATCH,PROXIES
