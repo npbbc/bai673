@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇸🇰 SK 01 - mola",
-        "🇸🇰 SK 02 - mola"
+        "🇸🇰 SK 02 - mola",
+        "🇸🇰 SK 03 - mola",
+        "🇸🇰 SK 04 - mola"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇰 SK 01 - mola",
-        "🇸🇰 SK 02 - mola"
+        "🇸🇰 SK 02 - mola",
+        "🇸🇰 SK 03 - mola",
+        "🇸🇰 SK 04 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },
