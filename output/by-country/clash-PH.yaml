@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 02 - mola
   type: ss
   server: 217.119.143.11
@@ -23,6 +23,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇭 PH 03 - mola
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 04 - mola
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -33,7 +40,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 04 - mola
+- name: 🇵🇭 PH 05 - mola
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -44,10 +51,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 05 - mola
+- name: 🇵🇭 PH 06 - mola
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -55,16 +62,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 06 - mola
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇵🇭 PH 07 - mola
   type: vmess
-  server: 217.119.143.17
+  server: 217.119.143.8
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -75,8 +75,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 08 - mola
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -94,18 +94,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 10 - mola
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.17
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 11 - mola
   type: vmess
   server: 217.119.143.10
@@ -117,6 +117,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 12 - mola
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -133,6 +144,7 @@ proxy-groups:
   - 🇵🇭 PH 09 - mola
   - 🇵🇭 PH 10 - mola
   - 🇵🇭 PH 11 - mola
+  - 🇵🇭 PH 12 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,5 +161,6 @@ proxy-groups:
   - 🇵🇭 PH 09 - mola
   - 🇵🇭 PH 10 - mola
   - 🇵🇭 PH 11 - mola
+  - 🇵🇭 PH 12 - mola
 rules:
 - MATCH,PROXIES
