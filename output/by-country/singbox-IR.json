@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇮🇷 IR 01 - mola",
-        "🇮🇷 IR 02 - mola"
+        "🇮🇷 IR 02 - mola",
+        "🇮🇷 IR 03 - mola",
+        "🇮🇷 IR 04 - mola"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇷 IR 01 - mola",
-        "🇮🇷 IR 02 - mola"
+        "🇮🇷 IR 02 - mola",
+        "🇮🇷 IR 03 - mola",
+        "🇮🇷 IR 04 - mola"
       ],
       "url": "https://www.google.com/generate_204"
     },
