@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - mola
   type: vmess
-  server: 84.75.165.26
+  server: 82.40.51.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 02 - mola
   type: vmess
-  server: 217.79.117.20
+  server: 84.75.165.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇴 NO 03 - mola
   type: vmess
   server: 84.75.165.17
@@ -39,18 +39,18 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 04 - mola
   type: vmess
-  server: 217.79.117.20
-  port: 1270
+  server: 84.75.165.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.79.117.20
+  servername: None
 - name: 🇳🇴 NO 05 - mola
   type: vmess
-  server: 84.75.165.24
+  server: 82.40.51.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,17 +61,6 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 06 - mola
   type: vmess
-  server: 84.75.165.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 07 - mola
-  type: vmess
   server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,28 +70,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 08 - mola
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 09 - mola
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,9 +81,6 @@ proxy-groups:
   - 🇳🇴 NO 04 - mola
   - 🇳🇴 NO 05 - mola
   - 🇳🇴 NO 06 - mola
-  - 🇳🇴 NO 07 - mola
-  - 🇳🇴 NO 08 - mola
-  - 🇳🇴 NO 09 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -128,8 +92,5 @@ proxy-groups:
   - 🇳🇴 NO 04 - mola
   - 🇳🇴 NO 05 - mola
   - 🇳🇴 NO 06 - mola
-  - 🇳🇴 NO 07 - mola
-  - 🇳🇴 NO 08 - mola
-  - 🇳🇴 NO 09 - mola
 rules:
 - MATCH,PROXIES
