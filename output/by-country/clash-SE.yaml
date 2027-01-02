@@ -6,32 +6,7 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - mola
   type: vmess
-  server: 151.247.88.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 02 - mola
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 03 - mola
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 04 - mola
-  type: vmess
-  server: 151.247.88.17
+  server: 151.247.88.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -40,9 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 05 - mola
+- name: 🇸🇪 SE 02 - mola
   type: vmess
-  server: 45.159.13.8
+  server: 151.247.88.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,26 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.159.13.8
-- name: 🇸🇪 SE 06 - mola
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 07 - mola
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 08 - mola
+  servername: None
+- name: 🇸🇪 SE 03 - mola
   type: vmess
   server: 151.247.88.44
   port: 1270
@@ -80,29 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 09 - mola
-  type: vmess
-  server: 62.93.166.180
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 10 - mola
-  type: vmess
-  server: 45.159.13.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 11 - mola
+- name: 🇸🇪 SE 04 - mola
   type: vmess
   server: 62.93.166.148
   port: 1270
@@ -113,7 +48,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 12 - mola
+- name: 🇸🇪 SE 05 - mola
+  type: vmess
+  server: 45.159.13.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 06 - mola
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 07 - mola
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 08 - mola
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 09 - mola
   type: vmess
   server: 45.159.13.17
   port: 1270
@@ -124,9 +102,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.159.13.17
-- name: 🇸🇪 SE 13 - mola
+- name: 🇸🇪 SE 10 - mola
   type: vmess
-  server: 45.159.13.8
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 11 - mola
+  type: vmess
+  server: 62.93.166.169
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -135,7 +124,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 14 - mola
+- name: 🇸🇪 SE 12 - mola
   type: vless
   server: 13.63.224.148
   port: 443
@@ -149,6 +138,28 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: 13.63.224.148
+- name: 🇸🇪 SE 13 - mola
+  type: vmess
+  server: 151.247.88.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 14 - mola
+  type: vmess
+  server: 62.93.166.180
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 15 - mola
   type: ss
   server: 45.159.13.9
@@ -157,30 +168,22 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 SE 16 - mola
-  type: vmess
-  server: 62.93.166.174
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇸🇪 SE 17 - mola
-  type: vmess
-  server: 62.93.166.169
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 18 - mola
   type: vmess
-  server: 151.247.88.8
+  server: 45.159.13.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -188,40 +191,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 19 - mola
-  type: vmess
-  server: 151.247.88.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 20 - mola
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 21 - mola
-  type: vmess
-  server: 151.247.88.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: 45.159.13.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -245,9 +215,6 @@ proxy-groups:
   - 🇸🇪 SE 16 - mola
   - 🇸🇪 SE 17 - mola
   - 🇸🇪 SE 18 - mola
-  - 🇸🇪 SE 19 - mola
-  - 🇸🇪 SE 20 - mola
-  - 🇸🇪 SE 21 - mola
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -271,8 +238,5 @@ proxy-groups:
   - 🇸🇪 SE 16 - mola
   - 🇸🇪 SE 17 - mola
   - 🇸🇪 SE 18 - mola
-  - 🇸🇪 SE 19 - mola
-  - 🇸🇪 SE 20 - mola
-  - 🇸🇪 SE 21 - mola
 rules:
 - MATCH,PROXIES
